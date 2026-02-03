@@ -1,0 +1,6 @@
+u_t + auu_x + u_xxx = 0
+u(x,t)= f(X) = f(x - ct)
+u_t = -cf'(X)
+u_x = f'(X)
+u_xxx = f"'(X) 
+-cf' + aff' + f''' = 0
